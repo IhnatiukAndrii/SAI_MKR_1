@@ -1,0 +1,12 @@
+# 2026-11-30 21:45 Kyiv, python3 -m unittest -v test_check_overview
+test_added_word_fails (test_check_overview.CheckOverviewTest.test_added_word_fails) ... ok
+test_overview_over_limit_fails (test_check_overview.CheckOverviewTest.test_overview_over_limit_fails) ... ok
+test_removed_keyword_fails (test_check_overview.CheckOverviewTest.test_removed_keyword_fails) ... ok
+test_reorder_with_new_date_passes (test_check_overview.CheckOverviewTest.test_reorder_with_new_date_passes) ... ok
+test_title_with_new_keyword_fails (test_check_overview.CheckOverviewTest.test_title_with_new_keyword_fails) ... ok
+test_unchanged_text_fails (test_check_overview.CheckOverviewTest.test_unchanged_text_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.264s
+
+OK
